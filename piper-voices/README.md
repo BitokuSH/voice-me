@@ -65,6 +65,18 @@ epoch 2400, chosen by objective metrics (quality, gates and background hiss)
 over epochs 1200-2500, which are statistically indistinguishable in quality.
 Known: a faint background hiss that is also in the training clips.
 
+## Hafif Erkan voice in this repository
+
+`custom/tr_TR-hafif-erkan/` is a Turkish male voice (medium quality) fine-tuned
+from the Yakışıklı Hüseyin model (epoch 2400) on about 18 minutes of one
+speaker's own recordings, for 1000 epochs. Like Hüseyin it is a DizgeBERT
+model: `"phoneme_type": "dizge"`, so it needs the Turkish G2P model below.
+The training clips were cleaned first (high-pass filter, light noise
+reduction, level matching, with the pauses attenuated and the edges trimmed to
+about 70 ms) to keep background hiss down. The files are exported from epoch
+1000 with `inference.noise_scale` 0.333. The recordings themselves are not in
+this repository.
+
 ## Updates
 
 An installed voice from this catalog follows its entry. voice-me reads this

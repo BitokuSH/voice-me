@@ -36,6 +36,23 @@
       }
     },
     {
+      "key": "tr_TR-hafif-erkan",
+      "name": "hafif erkan",
+      "locale": "tr_TR",
+      "language": "Turkish (Turkey)",
+      "quality": "medium",
+      "model": {
+        "url": "https://raw.githubusercontent.com/ErdemGKSL/voice-me/main/piper-voices/custom/tr_TR-hafif-erkan/model.onnx",
+        "size": 63517346,
+        "sha256": "8e5c81a8a73856d54833b7fd2348fcc56d7c2d0147fc2998ccb6c7a960d02f70"
+      },
+      "config": {
+        "url": "https://raw.githubusercontent.com/ErdemGKSL/voice-me/main/piper-voices/custom/tr_TR-hafif-erkan/config.json",
+        "size": 4854,
+        "sha256": "ad2ecfbeba89d40b0fde95340b32fed53641e77a4140da742389605866c3c1f2"
+      }
+    },
+    {
       "key": "tr_TR-fahrettin-medium",
       "name": "fahrettin",
       "locale": "tr_TR",
