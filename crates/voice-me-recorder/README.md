@@ -2,7 +2,7 @@
 
 A second executable (`voice-me-recorder`) that records a training dataset for a Piper voice and exports it as a zip the Colab notebook [`notebooks/Piper_Train_Dizge.ipynb`](../../notebooks/Piper_Train_Dizge.ipynb) trains from.
 
-It is the desktop twin of the Android recorder (`android-recorder/`): the same audio processing and the same zips, so a session moves freely between phones and PCs. The phone app's `sentences.csv` still holds the earlier list; until it is regenerated (the `dump_bundled_order` command in its README), sentences `00001`–`04999` read differently on the two apps. It runs on Linux (X11 and Wayland), Windows and macOS.
+It is the desktop twin of the Android recorder (`android-recorder/`): the same audio processing and the same zips, so a session moves freely between phones and PCs. The phone app now carries the same diverse sentences under their own ids `d00001`–`d04999` (its older ids `00001`–`04999` keep the earlier texts so takes already recorded on a phone stay valid), so ids `00001`–`04999` still read differently on the two apps; a zip's `metadata.csv` always carries each take's own text. It runs on Linux (X11 and Wayland), Windows and macOS.
 
 ```text
 cargo run --release -p voice-me-recorder -- [--dir <folder>] [--sentences <id|text csv>] [--import <zip>]
