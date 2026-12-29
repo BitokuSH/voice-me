@@ -44,7 +44,7 @@
       "model": {
         "url": "https://raw.githubusercontent.com/ErdemGKSL/voice-me/main/piper-voices/custom/tr_TR-hafif-erkan/model.onnx",
         "size": 63517346,
-        "sha256": "8e5c81a8a73856d54833b7fd2348fcc56d7c2d0147fc2998ccb6c7a960d02f70"
+        "sha256": "f29b7cbdebb6bffab695d201f14d976a5988cfdb067132386c41d2ad348d9604"
       },
       "config": {
         "url": "https://raw.githubusercontent.com/ErdemGKSL/voice-me/main/piper-voices/custom/tr_TR-hafif-erkan/config.json",
